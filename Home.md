@@ -48,3 +48,12 @@ There are currently 26 species of fish to catch. They come in different sizes, r
 | Megamaxilla  | Legendary   | Large    | Azura's Coast              | Dawn, Dusk   |
 
 ## Fishing Minigame
+When a fish is snagged, you must reduce its fatigue to zero before yours runs out. Hold the `attack` button to reel in and increase tension, release the button to stop reeling and reduce tension. 
+
+### Tension
+The tension indicator shows how much tension is being applied to the fishing line. If it gets too low or too high (i.e the fish icon moves into the left or right red zone), the fish will escape. Tension increases as the fish swims away from you, and while you're reeling in. 
+
+Higher tension tires out the fish faster, but also causes more fatigue drain to yourself when you reel in. A good strategy is to reel in until tension is high, but don't try to maintain high tension if you need to reel constantly, or you may run out of fatigue yourself.
+
+### Fatigue
+The bar below the tension indicator show the fish's fatigue. When it reaches 0 (or 10% if you have a fishing net), you'll catch the fish. Keep tension high to drain the fish's fatigue faster. Large and rare fish tend to have much higher fatigue, so you'll need to have a strategy for outlasting them. Minimise reeling in when tension is high, or chug some fortify/restore fatigue potions beforehand.
