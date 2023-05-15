@@ -8,7 +8,7 @@ Fishing rods can be bushcrafted if you have Ashfall installed, otherwise and van
 ### Usage
 Attach a lure or some bait to your fishing rod (see the [Bait](https://github.com/jhaakma/fishing/wiki#bait) section), find a body of water, and swing the fishing rod. Longer swings send the lure flying further. 
 
-If your lure lands in the water, simply wait until you see movement in the water. When the ripples reach the lure, press the `attack` button to hook the fish. If successful, you'll enter the fishing minigame (see the [[Fishing Minigame]]).
+If your lure lands in the water, simply wait until you see movement in the water. When the ripples reach the lure, press the `attack` button to hook the fish. If successful, you'll enter the fishing minigame (see the [Fishing Minigame](https://github.com/jhaakma/fishing/wiki#fishing-minigame)).
 
 ## Bait
 There are 3 types of bait and 2 types of lure. Each gives different benefits and can lead to catching different kinds of fish:
