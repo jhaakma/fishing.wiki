@@ -6,7 +6,7 @@ Welcome to the Ultimate Fishing Wiki!
 ### Acquiring
 Fishing rods can be bushcrafted if you have Ashfall installed, otherwise and vanilla fishing pole will be automatically converted into a wieldable version when you equip it. This mod adds fishing rods (and other supplies) to various merchants around Vvardenfell.
 ### Usage
-Attach a lure or some bait to your fishing rod (see the [[Bait]] section), find a body of water, and swing the fishing rod. Longer swings send the lure flying further. 
+Attach a lure or some bait to your fishing rod (see the [Bait](https://github.com/jhaakma/fishing/wiki#bait) section), find a body of water, and swing the fishing rod. Longer swings send the lure flying further. 
 
 If your lure lands in the water, simply wait until you see movement in the water. When the ripples reach the lure, press the `attack` button to hook the fish. If successful, you'll enter the fishing minigame (see the [[Fishing Minigame]]).
 
