@@ -3,7 +3,7 @@ Welcome to the Ultimate Fishing Wiki!
 ## How to Play
 
 ## Fishing Rods
-### How to get one
+### Acquiring
 Fishing rods can be bushcrafted if you have Ashfall installed, otherwise and vanilla fishing pole will be automatically converted into a wieldable version when you equip it. This mod adds fishing rods (and other supplies) to various merchants around Vvardenfell.
 ### Usage
 Attach a lure or some bait to your fishing rod (see the [[Bait]] section), find a body of water, and swing the fishing rod. Longer swings send the lure flying further. 
@@ -20,3 +20,6 @@ There are 3 types of bait and 2 types of lure. Each gives different benefits and
 | Baitfish      | Increase odds of catching large fish.          | Catch small fish with a spinner and equip them as bait.                  |
 | Shiny Lure    | Increased effectiveness during the day.        | Purchase from merchants or use slaughterfish scales or pearls.           |
 | Glowing Lure  | Increased effectiveness at night.              | Use glowbugs (must have [Glowbugs](https://www.nexusmods.com/morrowind/mods/50538) installed) |
+
+### Usage
+Equip a fishing rod, then equip the bait to attach it.
