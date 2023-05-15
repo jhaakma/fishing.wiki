@@ -2,13 +2,13 @@ Welcome to the Ultimate Fishing Wiki!
 
 ## How to Play
 
-## Fishing Rods
+## Fishing Rod
 ### Acquiring
 Fishing rods can be bushcrafted if you have Ashfall installed, otherwise and vanilla fishing pole will be automatically converted into a wieldable version when you equip it. This mod adds fishing rods (and other supplies) to various merchants around Vvardenfell.
 ### Usage
 Attach a lure or some bait to your fishing rod (see the [[Bait]] section), find a body of water, and swing the fishing rod. Longer swings send the lure flying further. 
 
-If your lure lands in the water, simply wait until you see movement in the water. When the ripples reach the lure, press the `attack` button to hook the fish. If successful, you'll enter the fishing minigame (see [[Minigame]]).
+If your lure lands in the water, simply wait until you see movement in the water. When the ripples reach the lure, press the `attack` button to hook the fish. If successful, you'll enter the fishing minigame (see the [[Fishing Minigame]]).
 
 ## Bait
 There are 3 types of bait and 2 types of lure. Each gives different benefits and can lead to catching different kinds of fish:
@@ -23,3 +23,28 @@ There are 3 types of bait and 2 types of lure. Each gives different benefits and
 
 ### Usage
 Equip a fishing rod, then equip the bait to attach it.
+
+## Fish
+There are currently 26 species of fish to catch. They come in different sizes, rarities, and around found in different locations:
+| Name         | Rarity      | Class   | Region                   | Times             |
+|--------------|-------------|---------|--------------------------|-------------------|
+| Largemouth Bass      | Common  | Medium  | Everywhere               | All times          |
+| Goby        | Common  | Small    | Everywhere               | All times          |
+| Salmon      | Common  | Medium  | Ascadian Isles Region | All times          |
+| Slaughterfish (Large)   | Common  | Large    | Everywhere               | All times          |
+| Slaughterfish (Small)   | Common  | Small    | Everywhere               | All times          |
+| Triggerfish  | Common  | Small    | Azura's Coast, Grazelands | All times          |
+| Tambaqui    | Uncommon    | Medium  | Grazelands, Azura's Coast, Molag Mar | All times          |
+| Arowana     | Uncommon    | Small    | West Gash                  | Day                |
+| Discus      | Uncommon    | Small    | Ascadian Isles, Azura's Coast | All times          |
+| Jelly Netch  | Rare        | Medium  | Deep Waters                | Night              |
+| Copperscale  | Rare        | Medium  | Ascadian Isles             | All times          |
+| Marrowfish   | Rare        | Medium  | Caves                      | All times          |
+| Blue Marlin  | Rare        | Large    | Deep Waters                | All times          |
+| Shadowfin    | Legendary   | Large    | West Gash                  | Night              |
+| Ashclaw      | Legendary   | Large    | Molag Mar                  | All times          |
+| Iskal        | Legendary   | Large    | Sheogorad                  | All times          |
+| Swampmaw     | Legendary   | Large    | Bitter Coast               | Night              |
+| Megamaxilla  | Legendary   | Large    | Azura's Coast              | Dawn, Dusk   |
+
+## Fishing Minigame
