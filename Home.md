@@ -41,6 +41,7 @@ There are currently 26 species of fish to catch. They come in different sizes, r
 | Copperscale  | Rare        | Medium  | Ascadian Isles             | All times          |
 | Marrowfish   | Rare        | Medium  | Caves                      | All times          |
 | Blue Marlin  | Rare        | Large    | Deep Waters                | All times          |
+| Sturgeon     | Rare        | Large    | Deep Waters               | All times |
 | Shadowfin    | Legendary   | Large    | West Gash                  | Night              |
 | Ashclaw      | Legendary   | Large    | Molag Mar                  | All times          |
 | Iskal        | Legendary   | Large    | Sheogorad                  | All times          |
