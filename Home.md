@@ -25,7 +25,7 @@ There are 3 types of bait and 2 types of lure. Each gives different benefits and
 Equip a fishing rod, then equip the bait to attach it.
 
 ## Fish
-There are currently 26 species of fish to catch. They come in different sizes, rarities, and around found in different locations:
+There are over 25 species of fish to catch. They come in different sizes, rarities, and around found in different locations:
 | Name         | Rarity      | Class   | Region                   | Times             |
 |--------------|-------------|---------|--------------------------|-------------------|
 | Largemouth Bass      | Common  | Medium  | Everywhere               | All times          |
