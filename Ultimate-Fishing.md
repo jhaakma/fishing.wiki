@@ -1,6 +1,4 @@
-Welcome to the Ultimate Fishing Wiki!
-
-## How to Play
+# How to Play
 
 ## Fishing Rod
 ### Acquiring
