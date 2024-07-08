@@ -1,7 +1,25 @@
 # Ultimate Fishing
+Ultimate Fishing adds a fishing minigame to Morrowind. 
+
+## Features
+- Over 25 fish to catch, from the humble trout to the mighty marlin
+- Fish found in different habitats, including fresh/salt water, temperate, tropical, swamp and arctic climates
+- Fishing minigame with fully animated player and fish animations, fishing line, water ripples, and a cinematic camera
+- Five "Legendary Fish" to catch for the ultimate angler's challenge
+- Fully integrated Fishing skill
+
+## Requirements
+- [Skills Module](https://www.nexusmods.com/morrowind/mods/46034)﻿
+- [MGE XE + MWSE](https://www.nexusmods.com/morrowind/mods/41102/)﻿
+- [The Crafting Framework](https://www.nexusmods.com/morrowind/mods/51009)
+- [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
+
+## Recommended Mods
+- [Ashfall](https://www.nexusmods.com/morrowind/mods/49057)﻿: Cook fish meat and craft fishing pole/net
+- [Glowbugs](https://www.nexusmods.com/morrowind/mods/50538)﻿: Glowbug thorax can be used as a glowing bait for nighttime fishing 
+- [OAAB Shipwrecks](https://www.nexusmods.com/morrowind/mods/51364)﻿: A future update will have a questline from a certain Old Man from this mod
 
 ## How to Play
-
 ### Fishing Rod
 #### Acquiring
 Fishing rods can be bushcrafted if you have Ashfall installed, otherwise and vanilla fishing pole will be automatically converted into a wieldable version when you equip it. This mod adds fishing rods (and other supplies) to various merchants around Vvardenfell.
@@ -36,7 +54,9 @@ There are 3 types of bait and 2 types of lure. Each gives different benefits and
 Equip a fishing rod, then equip the bait to attach it.
 
 ### Fish
-There are over 25 species of fish to catch. They come in different sizes, rarities, and around found in different locations:
+There are over 25 species of fish to catch. They come in different sizes, rarities, and around found in different locations. 
+
+**Note:** This list isn't comprehensive, new fish are added more frequently than the wiki is updated
 | Name         | Rarity      | Class   | Region                   | Times             |
 |--------------|-------------|---------|--------------------------|-------------------|
 | Largemouth Bass      | Common  | Medium  | Everywhere               | All times          |
